@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi Calculator Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <span class="hero-badge">STANDARD INSIGHTS</span>
+      <h1>Multi Calculator Pro</h1>
+    </div>
+
+    <div class="panel">
+      <section class="panel-left">
+        <div class="panel-title">
+          <p class="section-label">Calculator</p>
+          <h2>Choose a tool and enter values</h2>
+        </div>
+
+        <div class="field-group">
+          <label for="menu">Select Calculator</label>
+          <select id="menu">
+            <option value="">Select Calculator</option>
+            <option value="basic">1. Two Numbers (Sum, Diff, Product)</option>
+            <option value="temp">2. Celsius → Fahrenheit</option>
+            <option value="pythagorean">3. Hypotenuse</option>
+            <option value="triangle">4. Triangle Area</option>
+            <option value="gt10">5. Greater than 10</option>
+            <option value="larger">6. Which is Larger</option>
+            <option value="areaExt">7. Area Calculator Extended</option>
+            <option value="sum100">8. Sum 1–100</option>
+            <option value="harmonic">9. Harmonic Series</option>
+            <option value="powers">10. Square / Root / 4th</option>
+            <option value="sumSquares">11. Sum of Squares</option>
+            <option value="factorial">12. Factorial</option>
+            <option value="perfect">13. Perfect Numbers</option>
+            <option value="equation">14. Equation Solver</option>
+            <option value="exp">15. e^x Calculator</option>
+            <option value="circleSquare">16. Circle in Square</option>
+            <option value="circle">17. Circle Area & Circumference</option>
+            <option value="array">18. Array Stats</option>
+          </select>
+        </div>
+
+        <div id="inputs" class="form-fields"></div>
+
+        <button class="action-btn" onclick="calculate()">Calculate</button>
+      </section>
+
+      <aside class="panel-right">
+        <div class="result-card">
+          <div class="result-avatar">+</div>
+          <div class="result-copy">
+            <p>Result</p>
+            <div id="result">—</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
